@@ -1,6 +1,6 @@
 # UI motion spec
 
-Timings for Claude Code. All tweens use `TweenService`. "Back" = `Enum.EasingStyle.Back`, "Quad" = `Enum.EasingStyle.Quad`.
+UI animation timings. All tweens use `TweenService`. "Back" = `Enum.EasingStyle.Back`, "Quad" = `Enum.EasingStyle.Quad`.
 Respect reduced motion: if the player turns off "Reduce motion" in Settings (future), skip scale pops and shakes, keep fades.
 
 | What | Property | From → To | Time | Easing | Notes |

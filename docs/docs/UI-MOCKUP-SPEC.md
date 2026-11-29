@@ -1,6 +1,6 @@
 # UI mockup spec: HUD + core loop (turn 1)
 
-**For Claude Code.** Build spec for the mockups in `Throw a Jelly UI.dc.html` (design project). Covers the HUD
+Build spec for the mockups in `Throw a Jelly UI.dc.html` (design project). Covers the HUD
 frame, throw meter, in-flight HUD and reveal cutscene, in two options:
 
 - **A (faithful):** matches the reference screenshots. Dark panels, heavy black outlines, outlined coloured numbers.
@@ -70,13 +70,16 @@ hard-code).
 
 ### 1b. Icons (replace emoji)
 
-Style: **Twemoji** (Twitter/X emoji, CC-BY 4.0; credit "Twemoji by Twitter, Inc and other contributors" in the game
-description). Ten are the official Twemoji SVGs (📘 🛒 🎁 💪 💵 💎 🌿 🌋 ❄️ 🍬). `upgrades`, `slimes` and `zone_crystal`
-have no matching emoji and are custom-drawn in the same flat Twemoji style (36x36 viewBox, no outlines, two-tone shading).
+Style: **Free Icon Pack v3.1 (Basic)** by @gvesster, "1st Outline" variants (flat colour with a thick navy outline).
+Credit is optional but appreciated ("Icons by @gvesster" in the game description); the pack may not be resold or
+redistributed as an asset pack. Where the pack has no fitting icon (`slimes`, `rainbow`, `zone_desert`, `zone_ocean`,
+`zone_frost`, `zone_wasteland`, `zone_ancient`, `zone_future`, `zone_shadow`) the icon is custom-drawn in the same style
+(darker side rim, light facet bands, white sparkle, 12 px `#040435` outline at 256 px).
 
-Source SVGs in `icons/*.svg`, upload-ready PNGs in `icons/png/*.png` (256x256, transparent).
+Upload-ready PNGs are in `assets/icons/*.png` (256x256, transparent); editable SVGs for the custom icons are in
+`assets/icons/svg/`. The full key list and the source of each icon are in `assets/icons/README.md`.
 Upload each PNG as a Decal/Image, then use `ImageLabel` with `ScaleType = Fit`, `BackgroundTransparency = 1`.
-Keep the asset ids in one table, e.g. `Shared/UiIcons.luau`:
+Keep the asset ids in one table, `Shared/UiAssets.luau`:
 
 | Key | Used for | Size in HUD |
 | --- | --- | --- |
@@ -88,7 +91,7 @@ Keep the asset ids in one table, e.g. `Shared/UiIcons.luau`:
 | power | Throw Power stat | 46 |
 | cash | Cash stat, cash chips | 46 |
 | gem | Gems stat, reveal `+N` gems | 46 / 38 |
-| zone_meadow, zone_crystal, zone_lava, zone_frost, zone_candy | flight zone banner, Index zone cards | 42 |
+| zone_meadow, zone_jungle, zone_desert, zone_ocean, zone_frost, zone_crystal, zone_lava, zone_candy, zone_wasteland, zone_ancient, zone_future, zone_space, zone_shadow, zone_hell, zone_heaven | flight zone banner, Index zone cards (zones 1-15 in order) | 42 |
 
 **Icon contrast rule (applies everywhere).** An icon must never sit on a background of similar hue or value.
 - Keep tiles colourful, never plain white or grey. Pick the complementary hue: yellow/orange icons (⚡ 💪 🥕 👑) go on blue
@@ -101,7 +104,7 @@ Keep the asset ids in one table, e.g. `Shared/UiIcons.luau`:
 
 ### Robux glyph
 Use Roblox's own asset in Studio, not an upload: `rbxasset://textures/ui/common/robux.png` (white) or the
-`ImageLabel` from `MarketplaceService` price displays. `icons/robux.svg` is a mockup-only stand-in of the current hexagon glyph.
+`ImageLabel` from `MarketplaceService` price displays. `assets/icons/robux.png` is a mockup-only stand-in of the current hexagon glyph.
 
 ### 1c. Gradients (`UIGradient`, `Rotation = 90`, top to bottom)
 

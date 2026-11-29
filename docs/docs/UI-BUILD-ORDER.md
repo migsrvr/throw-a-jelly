@@ -1,10 +1,10 @@
 # UI build order
 
-For Claude Code. Build in this order; each step is shippable. Mockup ids refer to `Throw a Jelly UI.dc.html`.
+Build in this order; each step is shippable. Mockup ids refer to `Throw a Jelly UI.dc.html`.
 Read [UI-MOCKUP-SPEC.md](UI-MOCKUP-SPEC.md) for sizes and colours, [UI-MOTION.md](UI-MOTION.md) for timings.
 
 ## 0. Foundations (do first)
-- `src/ReplicatedStorage/Shared/UiAssets.luau`: fill in asset ids after uploading `icons/png` and `textures`.
+- `src/ReplicatedStorage/Shared/UiAssets.luau`: fill in asset ids after uploading `assets/icons` and `textures`.
 - Extend `UiKit`: `CreateGradientButton(kind)` (green / orange / blue / red / grey), `AddGradient(frame, light, mid, dark)`, `AddStripes(frame)`,
   `CreateIconPlate(icon, size)`, `CreateWindow(title, headerColours, size)` (header + stripes + gloss + close), `CreateTabs(list)`, `CreateProgressBar()`.
   Every screen below uses only these.
