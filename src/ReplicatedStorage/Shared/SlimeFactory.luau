@@ -22,49 +22,49 @@ local SlimeFactory = {}
 -- The authored front of every model is -Z (CFrame.lookAt faces the target).
 -- ============================================================================
 local MODEL_PATHS: { [string]: { string } } = {
-	-- Zone 1: Meadow
+	-- Zone 1: Forest
 	meadow_sprout = { "Meadow", "Sprout" },
 	meadow_clover = { "Meadow", "Clover" },
 	meadow_dandelion = { "Meadow", "Dandelion" },
 	meadow_honey = { "Meadow", "Honey" },
 	meadow_mushroom = { "Meadow", "Mushroom" },
 	meadow_bloom = { "Meadow", "Sakura Bloom" },
-	-- Zone 2: Crystal Cave
+	-- Zone 6: Underground
 	crystal_pebble = { "CrystalCave", "Pebble" },
 	crystal_quartz = { "CrystalCave", "Quartz" },
 	crystal_glowcap = { "CrystalCave", "Glowcap" },
 	crystal_amethyst = { "CrystalCave", "Amethyst" },
 	crystal_bat = { "CrystalCave", "Bat" },
 	crystal_prism = { "CrystalCave", "Prism Geode" },
-	-- Zone 3: Lava Fields
+	-- Zone 7: Lava
 	lava_ember = { "LavaFields", "Ember" },
 	lava_salamander = { "LavaFields", "Salamander" },
 	lava_volcano = { "LavaFields", "Volcano" },
 	lava_obsidian = { "LavaFields", "Obsidian Core" },
 	lava_phoenix = { "LavaFields", "Phoenix" },
 	lava_solar = { "LavaFields", "Solar Flare" },
-	-- Zone 4: Frost Peaks
+	-- Zone 5: Winter
 	frost_snowball = { "FrostPeaks", "Snowball" },
 	frost_glacier = { "FrostPeaks", "Glacier" },
 	frost_penguin = { "FrostPeaks", "Penguin" },
 	frost_aurora = { "FrostPeaks", "Aurora Borealis" },
 	frost_yeti = { "FrostPeaks", "Yeti" },
 	frost_cryo = { "FrostPeaks", "Cryo Monarch" },
-	-- Zone 5: Candy Land
+	-- Zone 8: Candy
 	candy_gumdrop = { "CandyLand", "Gumdrop" },
 	candy_cupcake = { "CandyLand", "Cupcake" },
 	candy_bubblegum = { "CandyLand", "Bubblegum" },
 	candy_cotton = { "CandyLand", "Cotton Cloud" },
 	candy_lollipop = { "CandyLand", "Lollipop" },
 	candy_royal = { "CandyLand", "Royal Sugar King" },
-	-- Zone 6: Desert Dunes
+	-- Zone 3: Desert
 	desert_sand = { "Desert", "Sand" },
 	desert_cactus = { "Desert", "Cactus" },
 	desert_mummy = { "Desert", "Mummy" },
 	desert_scarab = { "Desert", "Scarab" },
 	desert_djinn = { "Desert", "Djinn" },
 	desert_pharaoh = { "Desert", "Pharaoh" },
-	-- Zone 7: Acid Swamp
+	-- Zone 9: Wasteland
 	acid_sludge = { "Acid", "Sludge" },
 	acid_bubbling = { "Acid", "Bubbling" },
 	acid_hazmat = { "Acid", "Hazmat" },

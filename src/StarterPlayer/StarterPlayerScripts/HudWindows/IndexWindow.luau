@@ -28,7 +28,7 @@ export type IndexWindowHandle = {
 	Refresh: (state: any) -> (),
 }
 
-local ZONE_ICON_KEYS = { "zone_meadow", "zone_crystal", "zone_lava", "zone_frost", "zone_candy" }
+local ZONE_ICON_KEYS = { [1] = "zone_meadow", [5] = "zone_frost", [6] = "zone_crystal", [7] = "zone_lava", [8] = "zone_candy" }
 local CARD_W, CARD_H = 148, 190
 local COLS = 3 -- slime cards per line; a zone's 6 slimes wrap onto two lines
 local ROW_H = CARD_H * 2 + 6 + 10 + 30 + 4 -- two card lines + progress bar
@@ -234,7 +234,7 @@ function IndexWindow.Build(parent: Instance, ctx: IndexWindowContext): IndexWind
 		if ZONE_ICON_KEYS[zone.Index] then
 			zIcon = UiKit.CreateIcon(zCard, ZONE_ICON_KEYS[zone.Index], 78)
 		else
-			-- zones without an icon asset yet (Desert Dunes, Acid Swamp) show their emoji
+			-- zones without an icon asset yet (Jungle, Desert, Ocean, Wasteland, 10+) show their emoji
 			local emoji = Instance.new("TextLabel")
 			emoji.Size = UDim2.fromOffset(78, 78)
 			emoji.BackgroundTransparency = 1

@@ -194,7 +194,7 @@ function PlayerStateService.Sync(player: Player)
 					Kicker = "NEW ZONE REACHED",
 					Name = zone.Name,
 					Detail = if gems > 0 then `+{gems} Gems` else "Keep throwing!",
-					Icon = ({ "zone_meadow", "zone_crystal", "zone_lava", "zone_frost", "zone_candy" })[popup.Index],
+					Icon = ({ [1] = "zone_meadow", [5] = "zone_frost", [6] = "zone_crystal", [7] = "zone_lava", [8] = "zone_candy" })[popup.Index],
 					ShowShop = false,
 				})
 			end

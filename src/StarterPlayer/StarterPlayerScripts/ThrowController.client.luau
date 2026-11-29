@@ -71,7 +71,7 @@ local function applyTone(target: GuiObject, tone: UiKit.Tri)
 	})
 end
 
-local ZONE_ICON_KEYS = { "zone_meadow", "zone_crystal", "zone_lava", "zone_frost", "zone_candy" }
+local ZONE_ICON_KEYS = { [1] = "zone_meadow", [5] = "zone_frost", [6] = "zone_crystal", [7] = "zone_lava", [8] = "zone_candy" }
 
 -- ============================================================================
 -- 1. 9-SEGMENT VERTICAL POWER/LUCK METER ("TAP TO THROW!")
@@ -316,7 +316,7 @@ zoneBannerText.Font = Enum.Font.FredokaOne
 zoneBannerText.TextSize = 30
 zoneBannerText.TextColor3 = Color3.fromRGB(255, 255, 255)
 zoneBannerText.TextXAlignment = Enum.TextXAlignment.Left
-zoneBannerText.Text = "MEADOW"
+zoneBannerText.Text = "FOREST"
 zoneBannerText.Parent = zoneBanner
 UiKit.AddTextStroke(zoneBannerText)
 

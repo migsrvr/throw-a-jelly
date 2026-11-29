@@ -373,12 +373,12 @@ local CARD_TONE: UiKit.Tri = {
 	Mid = Color3.fromRGB(36, 37, 45),
 	Dark = Color3.fromRGB(27, 28, 34),
 }
--- Bar tier pill gradients (spec 3f): Pull-Up grey, Iron steel, Crystal blue, Magma orange, Starlight violet
+-- Bar tier pill gradients (spec 3f): Pull-Up grey, Iron steel, Bamboo green (Jungle), Sandstone tan (Desert), Starlight violet
 local TIER_TONES: { UiKit.Tri } = {
 	UiKit.Gradients.Grey,
 	UiKit.TriFromColor(Color3.fromRGB(140, 160, 185), 0.4, 0.3),
-	UiKit.Gradients.Blue,
-	UiKit.Gradients.Orange,
+	UiKit.TriFromColor(Color3.fromRGB(95, 180, 80), 0.4, 0.3),
+	UiKit.TriFromColor(Color3.fromRGB(215, 165, 90), 0.4, 0.3),
 	UiKit.Gradients.SlimesNav,
 }
 
