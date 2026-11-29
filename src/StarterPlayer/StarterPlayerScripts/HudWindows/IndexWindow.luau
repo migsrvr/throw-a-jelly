@@ -28,7 +28,23 @@ export type IndexWindowHandle = {
 	Refresh: (state: any) -> (),
 }
 
-local ZONE_ICON_KEYS = { [1] = "zone_meadow", [5] = "zone_frost", [6] = "zone_crystal", [7] = "zone_lava", [8] = "zone_candy" }
+local ZONE_ICON_KEYS = {
+	[1] = "zone_meadow",
+	[2] = "zone_jungle",
+	[3] = "zone_desert",
+	[4] = "zone_ocean",
+	[5] = "zone_frost",
+	[6] = "zone_crystal",
+	[7] = "zone_lava",
+	[8] = "zone_candy",
+	[9] = "zone_wasteland",
+	[10] = "zone_ancient",
+	[11] = "zone_future",
+	[12] = "zone_space",
+	[13] = "zone_shadow",
+	[14] = "zone_hell",
+	[15] = "zone_heaven",
+}
 local CARD_W, CARD_H = 148, 190
 local COLS = 3 -- slime cards per line; a zone's 6 slimes wrap onto two lines
 local ROW_H = CARD_H * 2 + 6 + 10 + 30 + 4 -- two card lines + progress bar
